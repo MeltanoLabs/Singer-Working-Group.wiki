@@ -2,9 +2,9 @@
 
 | header | header |
 | ------ | ------ |
-| State | Accepted/Completed/Etc. |
-| Discussion Thread | [link] |
-| Created | 2021-04-15 |
+| State | Draft \| Reviewing \| Accepted \| Not Accepted |
+| Discussion Thread(s) | [optional link] |
+| Created | 2021-09-27 |
 
 -----------------------
 
