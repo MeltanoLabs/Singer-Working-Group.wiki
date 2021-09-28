@@ -1,3 +1,5 @@
+## [SIP Template Doc](https://github.com/MeltanoLabs/Singer-Spec-Working-Group/wiki/SIP-Proposal-Template)
+
 ## Drafts
 
 Listed here the current SIP Drafts:
