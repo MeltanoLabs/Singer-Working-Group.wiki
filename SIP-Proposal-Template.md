@@ -1,4 +1,4 @@
-Instructions:
+Process:
 
 1. It's recommended to first open an issue to confirm the idea is viable and has some interest from the community.
 1. When you are ready to draft the proposal, copy the below into a new page with the next available SIP number and begin to fill out the document.
