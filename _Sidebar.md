@@ -6,7 +6,8 @@
 - [Discussions](https://github.com/MeltanoLabs/Singer-Spec-Working-Group/discussions)
 
 ## Singer Improvement Proposals (SIPs):
-- [SIP001] - Composable State Messages (Draft)
-- [SIP002] - Discoverable Capabilities and Settings (Draft)
+- [SIP01] - New Proposal Process (Draft)
+- [SIP02] - Composable State Messages (Draft)
+- [SIP03] - Discoverable Capabilities and Settings (Draft)
 
 
