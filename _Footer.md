@@ -1,0 +1,1 @@
+_A full list of Working Group issues is [here](https://github.com/MeltanoLabs/Singer-Spec-Working-Group/issues) and Discussions are [here](https://github.com/MeltanoLabs/Singer-Spec-Working-Group/discussions)._
